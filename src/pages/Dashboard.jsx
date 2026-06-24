@@ -17,7 +17,7 @@ function Dashboard() {
         try {
 
             const response = await axios.get(
-                "http://localhost:8082/dashboard/stats"
+                "https://backend-cftp.onrender.com/dashboard/stats"
             );
 
             setStats(response.data);

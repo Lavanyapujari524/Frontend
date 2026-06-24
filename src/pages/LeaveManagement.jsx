@@ -11,7 +11,7 @@ function LeaveManagement() {
 
             const response =
                 await axios.get(
-                    "http://localhost:8082/leave"
+                    "https://backend-cftp.onrender.com/leave"
                 );
 
             setLeaves(response.data);
@@ -33,7 +33,7 @@ function LeaveManagement() {
         try {
 
             await axios.put(
-                `http://localhost:8082/leave/approve/${id}`
+                `https://backend-cftp.onrender.com/leave/approve/${id}`
             );
 
             loadLeaves();
@@ -49,7 +49,7 @@ function LeaveManagement() {
         try {
 
             await axios.put(
-                `http://localhost:8082/leave/reject/${id}`
+                `https://backend-cftp.onrender.com/leave/reject/${id}`
             );
 
             loadLeaves();

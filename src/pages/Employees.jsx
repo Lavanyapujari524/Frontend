@@ -33,7 +33,7 @@ function Employees() {
 
         const response =
             await axios.post(
-                "http://localhost:8082/employees/upload-photo",
+                "https://backend-cftp.onrender.com/employees/upload-photo",
                 formData,
                 {
                     headers: {
@@ -274,7 +274,7 @@ function Employees() {
                     <button
                         onClick={() =>
                             window.open(
-                                "http://localhost:8082/export/employees"
+                                "https://backend-cftp.onrender.com/export/employees"
                             )
                         }
                     >
@@ -284,7 +284,7 @@ function Employees() {
                     <button
                         onClick={() =>
                             window.open(
-                                "http://localhost:8082/excel/employees"
+                                "https://backend-cftp.onrender.com/excel/employees"
                             )
                         }
                     >
@@ -362,7 +362,7 @@ function Employees() {
 
                                                     <img
                                                         src={
-                                                            `http://localhost:8082/profile-photos/${employee.profilePhoto}`
+                                                            `https://backend-cftp.onrender.com/profile-photos/${employee.profilePhoto}`
                                                         }
                                                         width="60"
                                                         height="60"
